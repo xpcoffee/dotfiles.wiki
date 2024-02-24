@@ -1,5 +1,8 @@
 A playbook/reference source for tools I use.
 
+**Configuration**
+
+See the [source of this repo](https://github.com/xpcoffee/dotfiles).
 
 **General**
  - vim
@@ -20,13 +23,11 @@ A playbook/reference source for tools I use.
  - [iterm2](https://iterm2.com) - [with hotkey window](https://iterm2.com/documentation-hotkey.html)
 
 **Windows**
-
  - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL) - better console
  - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install)
  - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/) - clipboard history & window tiling
  - [Windirstat](https://windirstat.net/) - storage analysis
 
 **Browser**
-
  - [Arc](https://arc.net/) - intuitive profile switching ; nice devtools
  - [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en&pli=1)
