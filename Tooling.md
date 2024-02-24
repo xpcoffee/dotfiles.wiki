@@ -1,4 +1,4 @@
-A playbook/reference source for tools I use.
+A playbook/reference for tools I use.
 
 **Configuration**
 
