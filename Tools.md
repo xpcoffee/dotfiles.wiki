@@ -10,6 +10,9 @@ A playbook/reference source for tools I use.
  - [fzf](https://github.com/junegunn/fzf)
  - [ag](https://github.com/ggreer/the_silver_searcher)
 
+## Linux
+
+ - [guake](http://guake-project.org/)
 
 ## Mac
 
@@ -22,5 +25,12 @@ A playbook/reference source for tools I use.
 
 ## Windows
 
+ - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL)
  - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install)
  - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/)
+ - [Windirstat](https://windirstat.net/)
+
+## Browser
+
+ - [Arc](https://arc.net/)
+ - [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en&pli=1)
