@@ -12,6 +12,8 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles).
  - [zoxide](https://github.com/ajeetdsouza/zoxide) - better cd
  - [fzf](https://github.com/junegunn/fzf) - better terminal menus & fuzzy-finding
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
+ - tmux
+   - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
 
 **Linux**
  - [guake](http://guake-project.org/) - hotkey terminal
