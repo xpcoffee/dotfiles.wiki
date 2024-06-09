@@ -2,18 +2,19 @@ A playbook/reference for tools I use.
 
 **Configuration**
 
-See the [source of this repo](https://github.com/xpcoffee/dotfiles).
+See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the README for how to install the config.
 
-**General**
- - vim
-   - [nvim](https://neovim.io/)
-   - [nvchad](https://github.com/NvChad/NvChad)
- - [fishshell](https://fishshell.com/)
+**Coding**
+ - [VSCode + Codespaces](https://code.visualstudio.com/) - for repositories that have been built for codespaces
+ - [IntelliJ community edition](https://www.jetbrains.com/idea/download/) - for JVM ecosystem
+ - [nvim](https://neovim.io/) - see [the config](https://github.com/xpcoffee/dotfiles/tree/master/vim)
+   - [coc](https://github.com/neoclide/coc.nvim) - don't forget to install language servers `CocInstall <coc-language>`
  - [zoxide](https://github.com/ajeetdsouza/zoxide) - better cd
  - [fzf](https://github.com/junegunn/fzf) - better terminal menus & fuzzy-finding
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
+ - ~[fishshell](https://fishshell.com/)~  - (deprecating this; moving back to `bash`)
 
 **Linux**
  - [guake](http://guake-project.org/) - hotkey terminal
