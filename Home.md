@@ -7,7 +7,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 **Coding**
  - [VSCode + Codespaces](https://code.visualstudio.com/) - for repositories that have been built for codespaces
  - [IntelliJ community edition](https://www.jetbrains.com/idea/download/) - for JVM ecosystem
- - [nvim](https://neovim.io/) - see [the config](https://github.com/xpcoffee/dotfiles/tree/master/vim)
+ - [nvim](https://neovim.io/) - see [the config](https://github.com/xpcoffee/dotfiles/tree/master/nvim)
    - [coc](https://github.com/neoclide/coc.nvim) - don't forget to install language servers `CocInstall <coc-language>`
  - [zoxide](https://github.com/ajeetdsouza/zoxide) - better cd
  - [fzf](https://github.com/junegunn/fzf) - better terminal menus & fuzzy-finding
