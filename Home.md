@@ -7,8 +7,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 **Coding**
  - [VSCode + Codespaces](https://code.visualstudio.com/) - for repositories that have been built for codespaces
  - [IntelliJ community edition](https://www.jetbrains.com/idea/download/) - for JVM ecosystem
- - [nvim](https://neovim.io/) - see [the config](https://github.com/xpcoffee/dotfiles/tree/master/nvim)
-   - [coc](https://github.com/neoclide/coc.nvim) - don't forget to install language servers `CocInstall <coc-language>`
+ - [neovim](https://neovim.io/) - see [the config](https://github.com/xpcoffee/dotfiles/tree/master/nvim)
  - [zoxide](https://github.com/ajeetdsouza/zoxide) - better cd
  - [fzf](https://github.com/junegunn/fzf) - better terminal menus & fuzzy-finding
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
@@ -26,7 +25,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [iterm2](https://iterm2.com) - [with hotkey window](https://iterm2.com/documentation-hotkey.html)
 
 **Windows**
- - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL) - better console
+ - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL) - better console; can also configure a quake window
  - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install)
  - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/) - clipboard history & window tiling
  - [Windirstat](https://windirstat.net/) - storage analysis
@@ -34,3 +33,9 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 **Browser**
  - [Arc](https://arc.net/) - intuitive profile switching ; nice devtools
  - [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en&pli=1)
+
+**Apps**
+ - [1Password](https://1password.com/)
+ - [Spotify](https://spotify.com/)
+ - [Whatsapp](https://spotify.com/)
+ - [Steam](https://steampowered.com/)
