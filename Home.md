@@ -13,7 +13,6 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
- - ~[fishshell](https://fishshell.com/)~  - (deprecating this; moving back to `bash`)
 
 **Linux**
  - [guake](http://guake-project.org/) - hotkey terminal
