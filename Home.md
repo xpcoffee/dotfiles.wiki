@@ -26,7 +26,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 **Windows**
  - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL) - better console; can also configure a quake window
    - [Nord theme (unofficial)](https://github.com/thismat/nord-windows-terminal?tab=readme-ov-file)
-   - Launch in tmux `ubuntu2404.exe run "cd ~ && tmux attach"`
+   - Launch in tmux `ubuntu2404.exe run "cd ~ && tmux new-session -A -s main"`
  - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install)
  - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/) - clipboard history & window tiling
  - [Windirstat](https://windirstat.net/) - storage analysis
