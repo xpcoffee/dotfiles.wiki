@@ -6,10 +6,11 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 
 **Coding**
  - [VSCode + Codespaces](https://code.visualstudio.com/) - for repositories that have been built for codespaces
- - [IntelliJ community edition](https://www.jetbrains.com/idea/download/) - for JVM ecosystem
- - [neovim](https://neovim.io/) - see [the config](https://github.com/xpcoffee/dotfiles/tree/master/nvim)
+ - [neovim](https://neovim.io/) - pairs with [this config](https://github.com/xpcoffee/dotfiles/tree/master/nvim)
+   _install the app image on ubuntu_
  - [zoxide](https://github.com/ajeetdsouza/zoxide) - better cd
  - [fzf](https://github.com/junegunn/fzf) - better terminal menus & fuzzy-finding
+   _on wsl install from git (apt has old version)_
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
@@ -23,16 +24,28 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [spaces](https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/mac) - with hotkeys, this turns spaces into equivalent of a tiled window manager
  - [iterm2](https://iterm2.com) - [with hotkey window](https://iterm2.com/documentation-hotkey.html)
 
+
 **Windows**
  - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL) - better console; can also configure a quake window
    - [Nord theme (unofficial)](https://github.com/thismat/nord-windows-terminal?tab=readme-ov-file)
    - Launch in tmux `ubuntu2404.exe run "cd ~ && tmux new-session -A -s main"`
  - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install)
  - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/) - clipboard history & window tiling
+   - windows-key + V - enable clipboard history
+   - keyboard manager - map caps-lock to escape
  - [Windirstat](https://windirstat.net/) - storage analysis
+ - Settings
+   - alt-tab behaviour - disable showing 3 most recent tabs
+
+**WSL**
+ - `xdg-open` and `wslu` for opening links e.g. windows-side browser
+
+    ```bash
+    sudo apt install xdg-utils wslu
+    ```
 
 **Browser**
- - [Arc](https://arc.net/) - intuitive profile switching ; nice devtools
+ - Edge (_I never thought I'd see the day_) - somehow it just works with vertical tabs without extra noise (copilot chat be damned tho)
  - [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb?hl=en&pli=1)
 
 **Apps**
