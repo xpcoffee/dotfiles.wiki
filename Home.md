@@ -25,7 +25,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 **Windows**
  - [Windows terminal](https://apps.microsoft.com/detail/9n0dx20hk701?rtc=1&hl=nl-nl&gl=NL) - better console; can also configure a quake window
    - [Nord theme (unofficial)](https://github.com/thismat/nord-windows-terminal?tab=readme-ov-file)
-   - Launch in tmux `ubuntu2404.exe run "cd ~ && tmux new-session -A -s main"`
+   - Launch in tmux `C:\Windows\system32\wsl.exe --distribution-id {84a38123-e7ef-43da-9d38-2ccb3a351cb8} -- bash -c "cd ~ && tmux new-session -A -s main"`
  - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install)
  - [Powertoys](https://learn.microsoft.com/en-us/windows/powertoys/) - clipboard history & window tiling
    - windows-key + V - enable clipboard history
@@ -33,6 +33,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [Windirstat](https://windirstat.net/) - storage analysis
  - Settings
    - alt-tab behaviour - disable showing 3 most recent tabs
+   - needing to press backticks multiple times - [there's a funky keyboard layout](https://superuser.com/questions/1854846/backtick-key-needs-to-be-pressed-twice-to-type-a-backtick-character-on-windows-1)
 
 **WSL**
  - `xdg-open` and `wslu` for opening links e.g. windows-side browser
