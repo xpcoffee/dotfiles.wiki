@@ -15,9 +15,6 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
 
-**Linux**
- - [guake](http://guake-project.org/) - hotkey terminal
-
 **Mac**
  - [alt-tab](https://alt-tab-macos.netlify.app/) - better app switching
  - [alfred](https://www.alfredapp.com/) - better spotlight + automation workflows
