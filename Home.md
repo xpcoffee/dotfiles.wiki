@@ -14,6 +14,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
+ - [nerdfont](https://www.nerdfonts.com/font-downloads) - droid sans 
 
 **Mac**
  - [alt-tab](https://alt-tab-macos.netlify.app/) - better app switching
