@@ -49,6 +49,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
 
 **Apps**
  - [1Password](https://1password.com/)
+   - [I use the SSH integration](https://developer.1password.com/docs/ssh/get-started/) - the SSH commands use the keyname as the identity file
  - [Spotify](https://spotify.com/)
  - [Whatsapp](https://spotify.com/)
  - [Steam](https://steampowered.com/)
