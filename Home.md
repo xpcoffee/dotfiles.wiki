@@ -14,6 +14,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
+ - [starship](https://starship.rs/) - prompt 
  - [nerdfont](https://www.nerdfonts.com/font-downloads) - droid sans 
 
 **Mac**
@@ -42,6 +43,10 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
     ```bash
     sudo apt install xdg-utils wslu
     ```
+- secret utils are used by multiple dev packages
+    ```bash
+   sudo apt update && sudo apt install -y libsecret-1-0 libsecret-1-dev
+   ```
 
 **Browser**
  - Edge (_I never thought I'd see the day_) - somehow it just works with vertical tabs without extra noise (copilot chat be damned tho)
