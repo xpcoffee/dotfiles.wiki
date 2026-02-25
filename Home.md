@@ -32,7 +32,10 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
    ```bash
    dotnet-install.sh --version 9.0.311
    ```
-
+ - python [uv](https://docs.astral.sh/[uv](https://docs.astral.sh/uv/)/)
+   ```bash
+   sudo snap install astral-uv --classic
+   ```
 
 **Mac**
  - [alt-tab](https://alt-tab-macos.netlify.app/) - better app switching
