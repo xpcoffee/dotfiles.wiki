@@ -8,6 +8,14 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [VSCode + Codespaces](https://code.visualstudio.com/) - for repositories that have been built for codespaces
  - [neovim](https://neovim.io/) - pairs with [this config](https://github.com/xpcoffee/dotfiles/tree/master/nvim)
    _install the app image on ubuntu_
+   - ripgrep - for searches
+     ```bash
+     sudo snap install ripgrep --classic
+     ```
+   - treesitter for some of my own plugins
+     ```bash
+     npm install -g treesitter-cli
+     ```
  - [zoxide](https://github.com/ajeetdsouza/zoxide) - better cd
  - [fzf](https://github.com/junegunn/fzf) - better terminal menus & fuzzy-finding
    _on wsl install from git (apt has old version)_
