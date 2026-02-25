@@ -15,7 +15,16 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
  - [starship](https://starship.rs/) - prompt 
- - [nerdfont](https://www.nerdfonts.com/font-downloads) - droid sans 
+ - [nerdfont](https://www.nerdfonts.com/font-downloads) - droid sans
+ - [nvm](https://github.com/nvm-sh/nvm) - for managing node versions
+   ```bash
+   nvm install node
+   ```
+ - [dotnet-install.sh](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) - for managing dotnet versions
+   ```bash
+   dotnet-install.sh --version 9.0.311
+   ```
+
 
 **Mac**
  - [alt-tab](https://alt-tab-macos.netlify.app/) - better app switching
