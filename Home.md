@@ -22,6 +22,7 @@ See the [source of this repo](https://github.com/xpcoffee/dotfiles). Read the RE
  - [ag](https://github.com/ggreer/the_silver_searcher) - better ack
  - tmux
    - [tpm](https://github.com/tmux-plugins/tpm) - tmux package manager; don't forget to install (`prefix + I`)
+   - [sesh](https://github.com/joshmedeski/sesh#how-to-install) - tmux session manager that integrates with zoxide
  - [starship](https://starship.rs/) - prompt 
  - [nerdfont](https://www.nerdfonts.com/font-downloads) - droid sans
  - [nvm](https://github.com/nvm-sh/nvm) - for managing node versions
